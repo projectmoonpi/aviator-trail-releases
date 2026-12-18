@@ -2,16 +2,15 @@
   "game": "aviator-trail",
   "tester": {
     "version": "0.1.0",
-    "number": 126,
-    "date": "2026-11-12",
-    "download": "https://github.com/projectmoonpi/aviator-trail-releases/releases/tag/v126",
+    "number": 127,
+    "date": "2026-12-18",
+    "download": "https://github.com/projectmoonpi/aviator-trail-releases/releases/tag/v127",
     "notes": [
-      "Safer updates: every download is signed by Project Moon Pi, and the game checks the signature before installing an update",
-      "Quieter updates: from this build on, Update now installs the next build by itself, with just a progress bar",
-      "The new Project Moon Pi badge, without the red swoosh, in the start-up intro, About and the installers",
-      "Careers now end with \"Your career ended due to…\" instead of \"You have died of…\"",
-      "Nobody dies any more: the fatigue-accident endings are redrawn (hospital, hay field, a bench with crutches) and the event texts are gentler",
-      "A small red helicopter on a helipad on the title picture is the way into a secret"
+      "New music all through the career: four to six different songs a stage, taking turns, and songs of their own for the helicopter route",
+      "The music suits the graphics style: band recordings in Hybrid and Modern Retro, real chiptunes in Classic 8-bit, the same chiptunes through one small speaker in Green Screen",
+      "Each song shows its credit in the corner as it starts; About lists every composer",
+      "Helicopter checkrides ask helicopter questions, from the FAA's helicopter test bank",
+      "The company you fly for has its own card on the main screen"
     ]
   }
 }
