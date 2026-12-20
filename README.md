@@ -3,7 +3,7 @@
 
 # Aviator Trail: tester downloads
 
-Aviator Trail is an Oregon Trail-style game about becoming an airline pilot, from flight school to the left seat at a major. Thanks for helping test it!
+Aviator Trail is an Oregon Trail-style game about becoming an airline pilot, from flight school to the left seat at a major. It's an app for Mac and Windows, and plays with a mouse, the keyboard or a game controller. Thanks for helping test it!
 
 ## Download the version for your computer
 
@@ -26,7 +26,7 @@ The Mac installer carries the game inside it, so installing needs no further dow
 **Mac** (macOS 13 or newer)
 1. Open `Install-Aviator-Trail-for-Mac.dmg` and double-click **Install Aviator Trail** in its window.
 2. The first time, macOS may say it can't check the developer. Open **System Settings › Privacy & Security** and click **Open Anyway**. (Or right-click the installer, choose **Open**, then **Open**.)
-3. It downloads the app for your Mac (about 330 MB), checks it, and puts it in **Applications**. The app itself may ask the same way the first time you open it.
+3. It checks the app it carries (one app for Intel and Apple silicon Macs) and puts it in **Applications**, with no further download. The app itself may ask the same way the first time you open it.
 
 
 The first start needs the internet. Each time you open the game you'll see a short tester agreement, with the date this build stops working: tick the box and click **Agree and continue**.
