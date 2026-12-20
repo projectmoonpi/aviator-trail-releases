@@ -2,10 +2,11 @@
   "game": "aviator-trail",
   "tester": {
     "version": "0.1.0",
-    "number": 128,
-    "date": "2026-12-19",
-    "download": "https://github.com/projectmoonpi/aviator-trail-releases/releases/tag/v128",
+    "number": 129,
+    "date": "2026-12-20",
+    "download": "https://github.com/projectmoonpi/aviator-trail-releases/releases/tag/v129",
     "notes": [
+      "About: small wording changes in How it started and Credits",
       "Game controllers: a PlayStation or Xbox-style controller moves between buttons, presses them and goes back a step",
       "The Mac installer carries the game inside it: no download while installing",
       "Installer progress bars show the percentage done",
